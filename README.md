@@ -37,7 +37,7 @@ If you give a complex task to the `harness_agent` tool, the tool may therefore r
 
 ## Contributing
 
-All PR titles must follow [Conventional Commits](https://www.conventionalcommits.org/) (enforced by CI). PRs are squash-merged, so the title becomes the commit message.
+All PR titles must follow [Conventional Commits](https://www.conventionalcommits.org/). PRs are squash-merged, so the title becomes the commit message.
 
 Commit types and their effect on versioning:
 - `fix:` → patch release
